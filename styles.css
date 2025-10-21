@@ -1,0 +1,71 @@
+
+
+body{
+    background-color: #c2ab71;
+}
+
+h1{
+    text-align: center;
+}
+
+
+button{
+    background-color: rgb(72, 133, 72);
+}
+button:hover{
+    background-color: rgb(58, 109, 58);
+}
+a{
+    color: wheat;
+    text-shadow: 1px 1px 1px rgb(3, 3, 3);
+    text-decoration: none;
+}
+.Logo{
+    width: 1200px;
+}
+li{
+    font-size: 20px;
+    text-shadow: 1px 1px 1px wheat;
+}
+.Headshot{
+    width: 250px;
+}
+.Gallery{
+    width: 700px; 
+}
+
+.Pictures{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+h4{
+    text-shadow: 1px 1px 1px wheat;
+}
+
+img{
+    border-style: hidden;
+    border-radius: 10000px;
+}
+
+.center{
+    text-align: center;
+    text-shadow: 1px 1px 1px wheat;
+}
+h2{
+    text-shadow: 1px 1px 1px wheat;
+}
+h1{
+    text-shadow: 1px 1px 1px wheat;
+}
+h5{
+    text-shadow: 1px 1px 1px wheat;
+}
+
+
+
+
+
+
+
